@@ -1,0 +1,1 @@
+{"name":"zhuye","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node build.mjs","test":"node qa/validate.mjs","smoke":"node qa/play.mjs start","package":"node package.mjs"},"dependencies":{"lucide":"1.96.0","three":"0.180.0"},"devDependencies":{"esbuild":"0.27.7","fflate":"^0.8.2","playwright-core":"1.64.1"},"license":"LicenseRef-MITNC-1.0"}
